@@ -1,0 +1,5 @@
+{
+  "name": "OmniCalc AI",
+  "description": "A sophisticated calculator blending standard arithmetic with a Gemini-powered AI math assistant for complex problem solving and explanations.",
+  "requestFramePermissions": []
+}
